@@ -11,7 +11,7 @@ The business cards example from the [howto video](https://www.youtube.com/embed/
 ### Deck Cards Game
 A Monsters Game Cards based on [Dungeon World](http://www.dungeon-world.com/) is available in the [MonsterCards](https://github.com/berteh/ScribusGenerator/tree/master/example/MonsterCards) directory (template and data), created by Dustin Andrews:
 
-[![Illustration: Example card deck of monsters, by Dustin Andrew](pic/MonsterCards_partial.png)](https://github.com/berteh/ScribusGenerator/raw/master/example/MonsterCards/MonsterCards_partial.pdf)
+[![Illustration: Example card deck of monsters, by Dustin Andrew](https://github.com/berteh/ScribusGenerator/raw/master/pic/MonsterCards_partial.png)](https://github.com/berteh/ScribusGenerator/raw/master/example/MonsterCards/MonsterCards_partial.pdf)
 
 ## command-line ideas
 

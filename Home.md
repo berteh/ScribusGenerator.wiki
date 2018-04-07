@@ -5,7 +5,7 @@ Don't hesitate to contribute with your favorite examples in the gallery, templat
 ## Gallery of examples (& some templates)
 
 ### Yearbook
-A traditional student photo yearbook template created by @heat4212: [Yearbook_template.zip](https://github.com/berteh/ScribusGenerator/files/1885893/Yearbook_template.zip)
+A traditional student photo [yearbook template](https://github.com/berteh/ScribusGenerator/files/1885893/Yearbook_template.zip) created by [heat4212](https://github.com/heat4212) (zip of 5,5kb).
 
 ### Deck Cards Game
 A Monsters Game Cards based on [Dungeon World](http://www.dungeon-world.com/) is available in the [MonsterCards](https://github.com/berteh/ScribusGenerator/tree/master/example/MonsterCards) directory (template and data), created by [Dustin Andrews](https://github.com/dustinandrews):

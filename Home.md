@@ -5,16 +5,23 @@ Don't hesitate to contribute with your favorite examples in the gallery, templat
 ## Gallery of examples (& some templates)
 
 ### Yearbook
-A traditional student photo [yearbook template](https://github.com/berteh/ScribusGenerator/files/1885893/Yearbook_template.zip) created by [heat4212](https://github.com/heat4212) (zip of 5,5kb).
+A traditional student photo yearbook template created by [heat4212](https://github.com/heat4212).
+
+It is available as [simple SLA template](https://github.com/berteh/ScribusGenerator/files/1885893/Yearbook_template.zip) (zip of 5,5kb), or [full example](https://github.com/berteh/ScribusGenerator/files/1887735/YearbookPortraitsTemplate.zip) with CSV data and random names and pictures (zip of 3Mb)
+
+[<img src="https://user-images.githubusercontent.com/24929631/38470663-2d45f890-3b1b-11e8-8329-f3363e4bbd17.PNG" alt="Illustration: Sample Yearbook, by @heat4212" width="200px">](https://user-images.githubusercontent.com/24929631/38470663-2d45f890-3b1b-11e8-8329-f3363e4bbd17.PNG)
+
 
 ### Deck Cards Game
 A Monsters Game Cards based on [Dungeon World](http://www.dungeon-world.com/) is available in the [MonsterCards](https://github.com/berteh/ScribusGenerator/tree/master/example/MonsterCards) directory (template and data), created by [Dustin Andrews](https://github.com/dustinandrews):
 
-[![Illustration: Example card deck of monsters, by Dustin Andrew](https://github.com/berteh/ScribusGenerator/raw/master/pic/MonsterCards_partial.png)](https://github.com/berteh/ScribusGenerator/raw/master/example/MonsterCards/MonsterCards_partial.pdf)
+[<img src="https://github.com/berteh/ScribusGenerator/raw/master/pic/MonsterCards_partial.png" alt="Example card deck of monsters, by Dustin Andrew" width="300px">](https://github.com/berteh/ScribusGenerator/raw/master/example/MonsterCards/MonsterCards_partial.pdf)
 
 ### Business Cards
 The business cards example from the [howto video](https://www.youtube.com/embed/kMsRn38TOiQ), its [template](https://github.com/berteh/ScribusGenerator/blob/master/example/Business_Card.sla) and [data](https://github.com/berteh/ScribusGenerator/blob/master/example/Business_Card.csv).
-![Single SLA file with all business cards of the company... in a few minutes!](https://github.com/berteh/ScribusGenerator/raw/master/pic/mergedSLA.png)
+
+[<img src="https://github.com/berteh/ScribusGenerator/raw/master/pic/mergedSLA.png" alt="Single SLA file with all business cards of the company... in a few minutes!" width="200px">](https://github.com/berteh/ScribusGenerator/blob/master/example/)
+
 
 ## command-line ideas
 

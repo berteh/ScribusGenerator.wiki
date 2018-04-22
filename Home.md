@@ -2,6 +2,9 @@ Welcome to the ScribusGenerator wiki!
 
 Don't hesitate to contribute with your favorite examples in the gallery, templates and command-line tricks.
 
+# WARNING for advanced users
+The current ways of using [SGAttributes](http://berteh.github.io/ScribusGenerator/#more-advanced-uses) is no longer available in Scribus 1.5.3 since the GUI was "improved" by restricting the "Type" of Attributes. I thus had to slightly change the syntax of the Attributes, as explained in [the documentation](http://berteh.github.io/ScribusGenerator/#changes-in-sgattribute-syntax)  ... Please update your template accordingly ([a script](https://github.com/berteh/ScribusGenerator/blob/master/ConvertSGAttributesToSG27.py) is also provided to do it automatically if you have many SGAttributes)
+
 ## Gallery of examples (& some templates)
 
 ### Yearbook

@@ -14,6 +14,10 @@ It is available as [simple SLA template](https://github.com/berteh/ScribusGenera
 
 [<img src="https://user-images.githubusercontent.com/24929631/38470663-2d45f890-3b1b-11e8-8329-f3363e4bbd17.PNG" alt="Illustration: Sample Yearbook, by @heat4212" width="200px">](https://user-images.githubusercontent.com/24929631/38470663-2d45f890-3b1b-11e8-8329-f3363e4bbd17.PNG)
 
+### Serious Game Cards Deck
+The Resilience Design Cards illustrate 30 sustainable innovation principles to guide Small and Medium Enterprises. These 30 double sided pdf cards have been generated, each in 3 languages, using Scribus Generator. Whole deck can be downloaded for free at [resilientweb.eu](http://resilientweb.eu/en/tools/resilience-toolkit/#toolkit)
+
+[<img src="https://image.slidesharecdn.com/resiliencedesigntoolkitextract-160115143849/95/resilience-design-toolkit-50-ingredients-for-sustainable-business-model-innovation-19-638.jpg?cb=1452877802" alt="Deck of 30 cards for sustainable business innovation" width="350px">](https://image.slidesharecdn.com/resiliencedesigntoolkitextract-160115143849/95/resilience-design-toolkit-50-ingredients-for-sustainable-business-model-innovation-19-638.jpg?cb=1452877802)
 
 ### Deck Cards Game
 A Monsters Game Cards based on [Dungeon World](http://www.dungeon-world.com/) is available in the [MonsterCards](https://github.com/berteh/ScribusGenerator/tree/master/example/MonsterCards) directory (template and data), created by [Dustin Andrews](https://github.com/dustinandrews):

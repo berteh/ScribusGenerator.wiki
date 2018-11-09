@@ -5,6 +5,13 @@ Don't hesitate to contribute with your favorite examples in the gallery, templat
 # WARNING for advanced users
 The current ways of using [SGAttributes](http://berteh.github.io/ScribusGenerator/#more-advanced-uses) is no longer available in Scribus 1.5.3 since the GUI was "improved" by restricting the "Type" of Attributes. I thus had to slightly change the syntax of the Attributes, as explained in [the documentation](http://berteh.github.io/ScribusGenerator/#changes-in-sgattribute-syntax)  ... Please update your template accordingly ([a script](https://github.com/berteh/ScribusGenerator/blob/master/ConvertSGAttributesToSG27.py) is also provided to do it automatically if you have many SGAttributes)
 
+## Tips and tricks
+Create nice lists from CSV by using any UTF-8 character that would display as a nice bullet directly in your CSV. This character needs to be supported by the font in this particular scribus text paragraph. Some examples:
+Paul," • Green\n • Red\n • Blue" ,
+Bob," ● Green\n ↝ Red\n ∘ Blue\n, 😁 Green\n ☆ Red\n ✔ Blue" ,
+
+Just copy-past the utf-8 symbol from any characters table on the internet, like https://unicode-table.com/en/#emoticons... and make sure you save your CSV as UTF-8.
+
 ## Gallery of examples (& some templates)
 
 ### Yearbook

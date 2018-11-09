@@ -7,8 +7,9 @@ The current ways of using [SGAttributes](http://berteh.github.io/ScribusGenerato
 
 ## Tips and tricks
 Create nice lists from CSV by using any UTF-8 character that would display as a nice bullet directly in your CSV. This character needs to be supported by the font in this particular scribus text paragraph. Some examples:
-Paul," • Green\n • Red\n • Blue" ,
-Bob," ● Green\n ↝ Red\n ∘ Blue\n, 😁 Green\n ☆ Red\n ✔ Blue" ,
+
+`Simple list," • Green\n • Red\n • Blue"`
+`Funny list," ● Green\n ↝ Red\n ∘ Blue\n, 😁 Purple\n ☆ Yellow\n ✔ Pink"`
 
 Just copy-past the utf-8 symbol from any characters table on the internet, like https://unicode-table.com/en/#emoticons... and make sure you save your CSV as UTF-8.
 

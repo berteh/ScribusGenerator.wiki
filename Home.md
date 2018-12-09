@@ -2,32 +2,6 @@ Welcome to the ScribusGenerator wiki!
 
 Don't hesitate to contribute with your favorite examples in the gallery, templates and command-line tricks.
 
-# WARNING for advanced users
-The current ways of using [SGAttributes](http://berteh.github.io/ScribusGenerator/#more-advanced-uses) is no longer available in Scribus 1.5.3 since the GUI was "improved" by restricting the "Type" of Attributes. I thus had to slightly change the syntax of the Attributes, as explained in [the documentation](http://berteh.github.io/ScribusGenerator/#changes-in-sgattribute-syntax)  ... Please update your template accordingly ([a script](https://github.com/berteh/ScribusGenerator/blob/master/ConvertSGAttributesToSG27.py) is also provided to do it automatically if you have many SGAttributes)
-
-## Tips and tricks
-### Lists in CSV
-Create nice lists from CSV by using any UTF-8 character that would display as a nice bullet directly in your CSV. This character needs to be supported by the font in this particular scribus text paragraph. Some examples:
-
-    Simple list," • Green\n • Red\n • Blue"
-    Funny list," ● Green\n ↝ Red\n ∘ Blue\n, 😁 Purple\n ☆ Yellow\n ✔ Pink"
-
-Just copy-past the utf-8 symbol from any characters table on the internet, like https://unicode-table.com/en/#emoticons... and make sure you save your CSV as UTF-8.
-
-### 
-
-Cards deck walkthrough by @UltraSalem, as used for [his beautiful Kings of War Vanguard cards](https://gitlab.com/blkjck/kow_player_aids):
-
-1. Build your card and card back once.
-2. Ensure a text box appears on the card somewhere containing "%VAR_NEXT-RECORD%".
-3. Raise the %VAR_NEXT-RECORD% text box to be **the highest level** using the up arrow in the properties box.
-4. Select all and group all the card elements together.
-5. Item menu -> multiple duplicate. Make it repeat an additional 3 times to fill the page with 4 cards. 1.5mm vertical gap.
-6. Select each card group and ungroup them in turn.
-7. Remove the %VAR_NEXT-RECORD% text box from the last card. The script knows to go to the next record at the end of the single page automatically.
- 
-For some reason it gets all wonky if the card elements are still grouped when running the script, output only starting half way down the first page, and every other page was blank.
-
 ## Gallery of examples (& some templates)
 
 ### Yearbook
@@ -56,3 +30,31 @@ The business cards example from the [howto video](https://www.youtube.com/embed/
 ## command-line ideas
 
 How do you use ScribusGenerator in combination with other tools via the command-line?
+
+
+## Tips and tricks
+### Lists in CSV
+Create nice lists from CSV by using any UTF-8 character that would display as a nice bullet directly in your CSV. This character needs to be supported by the font in this particular scribus text paragraph. Some examples:
+
+    Simple list," • Green\n • Red\n • Blue"
+    Funny list," ● Green\n ↝ Red\n ∘ Blue\n, 😁 Purple\n ☆ Yellow\n ✔ Pink"
+
+Just copy-past the utf-8 symbol from any characters table on the internet, like https://unicode-table.com/en/#emoticons... and make sure you save your CSV as UTF-8.
+
+### Cards deck walkthrough 
+
+A short step-by-step guide to create your cards deck, by @UltraSalem, as used for [his beautiful Kings of War Vanguard cards](https://gitlab.com/blkjck/kow_player_aids):
+
+1. Build your card and card back once.
+2. Ensure a text box appears on the card somewhere containing "%VAR_NEXT-RECORD%".
+3. Raise the %VAR_NEXT-RECORD% text box to be **the highest level** using the up arrow in the properties box.
+4. Select all and group all the card elements together.
+5. Item menu -> multiple duplicate. Make it repeat an additional 3 times to fill the page with 4 cards. 1.5mm vertical gap.
+6. Select each card group and ungroup them in turn.
+7. Remove the %VAR_NEXT-RECORD% text box from the last card. The script knows to go to the next record at the end of the single page automatically.
+ 
+For some reason it gets all wonky if the card elements are still grouped when running the script, output only starting half way down the first page, and every other page was blank.
+
+
+# WARNING for advanced users
+The former ways of using [SGAttributes](http://berteh.github.io/ScribusGenerator/#more-advanced-uses) is no longer available in Scribus 1.5.3 since the GUI was "improved" by restricting the "Type" of Attributes. I thus had to slightly change the syntax of the Attributes, as explained in [the documentation](http://berteh.github.io/ScribusGenerator/#changes-in-sgattribute-syntax)  ... Please update your template accordingly ([a script](https://github.com/berteh/ScribusGenerator/blob/master/ConvertSGAttributesToSG27.py) is also provided to do it automatically if you have many SGAttributes)

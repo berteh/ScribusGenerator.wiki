@@ -10,6 +10,9 @@ So does [Google Spreadsheet](http://drive.google.com): pick `File > Download As 
 
 Excel supports exporting to a variant of CSV (called TSV), but is not good at exporting UTF-8 encoded files. Consider using the free CSVio add-in to export easier your data to proper UTF-8 csv files: http://www.csvio.net/
 
+## Strange line jump / data lost
+
+If your data includes linefeeds kindly quote your data fields. In the save as csv settings, telling LibreOffice/OpenOffice to put all fields in quotes fixes some clipped data issues.
 
 ## Integrating multiple data sources
 Many tools already exist and do a good job at integrating data sources.

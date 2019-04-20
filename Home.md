@@ -9,7 +9,7 @@ A traditional student photo yearbook template created by [heat4212](https://gith
 
 It is available as [simple SLA template](https://github.com/berteh/ScribusGenerator/files/1885893/Yearbook_template.zip) (zip of 5,5kb), or [full example](https://github.com/berteh/ScribusGenerator/files/1887735/YearbookPortraitsTemplate.zip) with CSV data and random names and pictures (zip of 3Mb)
 
-Kindly note the syntax of the multiple entry token changed after this example was released. You thus need to replace %VAR_NEXT-RECORD% with to %SG_NEXT-RECORD%. [More info here](https://github.com/berteh/ScribusGenerator#changes-in-next-record-syntax).
+_Kindly note the syntax of the multiple entry token changed after this example was released. You thus need to replace `%VAR_NEXT-RECORD%` with to > %SG_NEXT-RECORD%. [More info here](https://github.com/berteh/ScribusGenerator#changes-in-next-record-syntax)._
 
 [<img src="https://user-images.githubusercontent.com/24929631/38470663-2d45f890-3b1b-11e8-8329-f3363e4bbd17.PNG" alt="Illustration: Sample Yearbook, by @heat4212" width="200px">](https://user-images.githubusercontent.com/24929631/38470663-2d45f890-3b1b-11e8-8329-f3363e4bbd17.PNG)
 

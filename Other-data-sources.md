@@ -45,8 +45,14 @@ or
 More over INTO OUTFILE at http://dev.mysql.com/doc/refman/5.1/en/select.html
 
 #### Postgresql
+Locally on the server you can use ''COPY'', as per http://www.postgresqltutorial.com/export-postgresql-table-to-csv-file/:
 
-toggle unaligned output with the ```\a``` switch, activate a comma as a separator with ```\f ,```. Send output to a file with ```\o myfile.csv```, then query your database.
+    COPY persons(email)
+    TO 'C:\tmp\persons_email_db.csv' DELIMITER ',' CSV;
+
+In case you have the access to a remote PostgreSQL database server, but you don’t have sufficient privileges to write to a file on it, you can use the PostgreSQL built-in command `\copy`.
+
+A third option is to run pgsql client from the commande line, toggle unaligned output with the ```\a``` switch, activate a comma as a separator with ```\f ,```. Send output to a file with ```\o myfile.csv```, then query your database.
  
 #### Sqlite3
 

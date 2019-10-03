@@ -6,7 +6,7 @@ Don't hesitate to contribute with your favorite examples in the gallery, templat
 Introductions to Scribus Generator are available in other languages (feel free to improve this list!)
 
 * in German: [Anleitung: Scribus-Layouts automatisch aus CSV-Datei füllen](https://www.tutonaut.de/anleitung-scribus-layouts-automatisch-aus-csv-datei-fuellen)
-* In Spanish: Scribus Generator: Mail Merge con Scribus(https://javiersam.blogspot.com/2011/12/scribus-generator-mail-merge-con.html)
+* In Spanish: [Scribus Generator: Mail Merge con Scribus](https://javiersam.blogspot.com/2011/12/scribus-generator-mail-merge-con.html)
 
 ## Gallery of examples (& some templates)
 

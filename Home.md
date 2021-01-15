@@ -22,11 +22,7 @@ _Kindly note the syntax of the multiple entry token changed after this example w
 ### Serious Game Cards Deck
 The Resilience Design Cards illustrate 30 sustainable innovation principles to guide Small and Medium Enterprises. These 30 double sided pdf cards have been generated, each in 3 languages, using Scribus Generator for the EU Interreg ResilientWEB project. Whole deck used to be downloadable for free at [resilientweb.eu](http://resilientweb.eu/en/tools/resilience-toolkit/#toolkit)
 
-Some explanations:
-
-[<img src="https://image.slidesharecdn.com/resiliencedesigntoolkitextract-160115143849/95/resilience-design-toolkit-50-ingredients-for-sustainable-business-model-innovation-19-638.jpg?cb=1452877802" alt="Deck of 30 cards for sustainable business innovation" width="350px">](https://image.slidesharecdn.com/resiliencedesigntoolkitextract-160115143849/95/resilience-design-toolkit-50-ingredients-for-sustainable-business-model-innovation-19-638.jpg?cb=1452877802)
-
-Scribus material:
+#### Scribus material:
 
 [Template](https://github.com/berteh/ScribusGenerator/files/5822830/ResilientWebCards_draft.sla.txt) and 
 [sample data set](https://github.com/berteh/ScribusGenerator/files/5822855/141023_resweb-cards-prototype-partial.csv.txt) (remove txt extension)
@@ -35,13 +31,14 @@ The template uses dynamic texts in different layers (1 per language), dynamic co
 
 [<img src="https://user-images.githubusercontent.com/36950/104776607-9efdec80-577a-11eb-999d-5145cd5cb043.jpg" alt="ResilientWEB Deck template" width="350px">](https://user-images.githubusercontent.com/36950/104776607-9efdec80-577a-11eb-999d-5145cd5cb043.jpg)
 
-The result if a full double sided cards deck in multiple languages:
+The result if a full double sided cards deck in multiple languages [sample FR SLA card](https://github.com/berteh/ScribusGenerator/files/5822833/watch.sla.txt)
 
-[watch.sla.txt](https://github.com/berteh/ScribusGenerator/files/5822833/watch.sla.txt)
 [<img src="https://user-images.githubusercontent.com/36950/104776953-306d5e80-577b-11eb-835d-a9c8493c66f7.jpg" alt="function EN card" width="350px">](https://user-images.githubusercontent.com/36950/104776953-306d5e80-577b-11eb-835d-a9c8493c66f7.jpg)
 [<img src="https://user-images.githubusercontent.com/36950/104777132-76c2bd80-577b-11eb-9811-812d96374911.jpg" alt="watch FR card" width="350px">](https://user-images.githubusercontent.com/36950/104777132-76c2bd80-577b-11eb-9811-812d96374911.jpg)
 
+#### Some context and explanations:
 
+[<img src="https://image.slidesharecdn.com/resiliencedesigntoolkitextract-160115143849/95/resilience-design-toolkit-50-ingredients-for-sustainable-business-model-innovation-19-638.jpg?cb=1452877802" alt="Deck of 30 cards for sustainable business innovation" width="350px">](https://image.slidesharecdn.com/resiliencedesigntoolkitextract-160115143849/95/resilience-design-toolkit-50-ingredients-for-sustainable-business-model-innovation-19-638.jpg?cb=1452877802)
 
 ### Deck Cards Game
 A Monsters Game Cards based on [Dungeon World](http://www.dungeon-world.com/) is available in the [MonsterCards](https://github.com/berteh/ScribusGenerator/tree/master/example/MonsterCards) directory (template and data), created by [Dustin Andrews](https://github.com/dustinandrews):

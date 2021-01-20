@@ -5,7 +5,7 @@ As running Scribus Generator from the command line is currently the only option 
 * https://www.macworld.co.uk/how-to/mac-software/how-use-terminal-on-mac-3608274/
 
 ## running Scribus Generator from the command line
-After reading the documents above, let's imagine that your SLA template and CSV data are in your folder _Documents/scribus_, and that you downloaded [ScribusGenerator-master.zip](https://github.com/berteh/ScribusGenerator/archive/master.zip) from Github and uncompressed it in your folder _Downloads/ScribusGenerator-master_. You would then
+After reading the documents above, let's imagine that your SLA template and CSV data are in your folder _Documents/scribus_, and that you downloaded [ScribusGenerator-master.zip](https://github.com/berteh/ScribusGenerator/archive/master.zip) from Github (or the Python3 version [ScribusGenerator-python3.zip](https://github.com/berteh/ScribusGenerator/archive/python3.zip) for Scribus 1.5.6+) and uncompressed it in your folder _Downloads/ScribusGenerator-master_. You would then
 
 1. open a Terminal
 1. go to your project directory: `cd ~/Documents/scribus`

@@ -22,7 +22,7 @@ After reading the documents above, let's imagine that your SLA template and CSV 
 
 If you want more help to create a particular command don't hesitate to give me a few more details on your particular needs in a [new issue](https://github.com/berteh/ScribusGenerator/issues/new)... We'll make a collection of those on this wiki ;)
 
-
+### generate PDF from command line
 A useful next step is then to **generate PDF documents** out of all the SLA documents, once you checked them out. For that purpose 
 
 1. download the [to-pdf.py](https://raw.githubusercontent.com/aoloe/scribus-script-repository/master/to-pdf/to-pdf.py) script by Ale Rimoldi, into your _Downloads/_ folder.

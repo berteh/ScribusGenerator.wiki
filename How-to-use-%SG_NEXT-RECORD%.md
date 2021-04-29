@@ -7,7 +7,7 @@ This page gathers tips and examples. Your contribution is welcome to improve thi
 Some day a screencast might cover the topic, but in the meanwhile below is Berteh's way of doing templates with multiple records:
 
 1.  create one item fully laidout
-2.  add %SG_NEXT-RECORD% before the first element of this item, make it smaller if it's touching a text element so Scribus makes it a different (ITEXT) element entirely, that will be cleaned entirely by the script
+2.  add ``%SG_NEXT-RECORD%`` before the first element of this item, make it smaller if it's touching a text element so Scribus makes it a different (``ITEXT``) element entirely, that will be cleaned entirely by the script
 3.  Check source code in XML editor to make sure SG_NEXT-RECORD is indeed located *before* any other variable in the source code (both in sequence AND in hierarchy, to be sure, siblings and children are OK, but no other variable should be in an ancestor of it.)
 3.  Back in Scribus, group all elements of item (ctrl+g)
 4.  Menu item > mutliple duplicate to duplicate as much as needed (even multiple rows)
@@ -19,8 +19,39 @@ Run the generator script with appropriate data in "merge" mode, and enjoy the ni
   <img src="http://imgur.com/8yRVWOEl.png" />
 </a>
 
-For inspiration the relate source files, with dynamic pdf link annotations for 2 phones and mails, pictures  ([original discussions](https://github.com/berteh/ScribusGenerator/issues/157#issuecomment-647188950))
+For inspiration, the related source files (remove txt extension), with dynamic pdf link annotations for 2 phones and mails, pictures  ([original discussions](https://github.com/berteh/ScribusGenerator/issues/157#issuecomment-647188950))
 
-[chairs-template.B.csv.txt](https://github.com/berteh/ScribusGenerator/files/4810357/chairs-template.B.csv.txt)
-[chairs-template.B.sla.txt](https://github.com/berteh/ScribusGenerator/files/4810358/chairs-template.B.sla.txt)
-[chairs-template.Bdouble.sla.txt](https://github.com/berteh/ScribusGenerator/files/4810359/chairs-template.Bdouble.sla.txt)
+- [chairs-template.B.csv.txt](https://github.com/berteh/ScribusGenerator/files/4810357/chairs-template.B.csv.txt)
+- [chairs-template.B.sla.txt](https://github.com/berteh/ScribusGenerator/files/4810358/chairs-template.B.sla.txt)
+- [chairs-template.Bdouble.sla.txt](https://github.com/berteh/ScribusGenerator/files/4810359/chairs-template.Bdouble.sla.txt)
+
+
+### Another approach by @UltraSalem, for a cards deck
+
+A short step-by-step guide to create your cards deck, by @UltraSalem, as used for [his beautiful Kings of War Vanguard cards](https://gitlab.com/blkjck/kow_player_aids):
+
+1. Build your card and card back once.
+2. Ensure a text box appears on the card somewhere containing ``%SG_NEXT-RECORD%``.
+3. Raise the %SG_NEXT-RECORD% text box to be **the highest level** using the up arrow in the properties box.
+4. Select all and group all the card elements together.
+5. Item menu -> multiple duplicate. Make it repeat an additional 3 times to fill the page with 4 cards. 1.5mm vertical gap.
+6. Select each card group and ungroup them in turn.
+7. Remove the %SG_NEXT-RECORD% text box from the last card. The script knows to go to the next record at the end of the single page automatically.
+ 
+For some reason it gets all wonky if the card elements are still grouped when running the script, output only starting half way down the first page, and every other page was blank.
+
+### FAQ
+
+#### Does grouping make a difference?
+
+No. I just group them because it makes the layout of repeating elements a breeze with the multiply and "align and distribute" features. Really nice things in there to either glue things with no spacing, or spacing them evenly, align, spread... you name it.
+
+But maybe it does in more recent Scribus versions as Grouping and then Ungrouping elements seems to changer their sequence in the SLA source file... but sometimes only.
+
+#### Why is it so tough ?
+
+The %SG_NEXT-RECORD% is processed as soon as it is met in the **sequential** order of the lines in the SLA template source code... because at the time of implementing it Scribus did not properly use the XML elements hierarchy for groups.
+
+Combined with the fact that elements are stored in the SLA more or less in their order of creation rather than graphical position it becomes really difficult.  I usually resort to moving the element containg the %SG_NEXT-RECORD% manually in the SLA code if fixing it seems difficult.
+
+We needed a mechanism that could fit any layout (left-right, right-left, top-bottom, multiple rows or columns, you name it), and would integrate with the Scribus user interface without changes. Any improvement idea is welcome, simply ([create a new issue](https://github.com/berteh/ScribusGenerator/issues/new/choose)).

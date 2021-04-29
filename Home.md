@@ -19,6 +19,14 @@ _Kindly note the syntax of the multiple entry token changed after this example w
 
 [<img src="https://user-images.githubusercontent.com/24929631/38470663-2d45f890-3b1b-11e8-8329-f3363e4bbd17.PNG" alt="Illustration: Sample Yearbook, by @heat4212" width="200px">](https://user-images.githubusercontent.com/24929631/38470663-2d45f890-3b1b-11e8-8329-f3363e4bbd17.PNG)
 
+The feature to include several data records on a single page (or document) works great but is error prone, please read (and improve) our dedicated wiki page: https://github.com/berteh/ScribusGenerator/wiki/How-to-use-%25SG_NEXT-RECORD%25
+
+[Similar idea with alternating layout](https://github.com/berteh/ScribusGenerator/wiki/How-to-use-%25SG_NEXT-RECORD%25) for an adresses sheet:
+
+<a href="http://i.imgur.com/8yRVWOE.png">
+  <img src="http://imgur.com/8yRVWOEl.png" />
+</a>
+
 ### Serious Game Cards Deck
 The Resilience Design Cards illustrate 30 sustainable innovation principles to guide Small and Medium Enterprises. These 30 double sided pdf cards have been generated, each in 3 languages, using Scribus Generator for the EU Interreg ResilientWEB project. Whole deck used to be downloadable for free at [resilientweb.eu](http://resilientweb.eu/en/tools/resilience-toolkit/#toolkit)
 
@@ -56,6 +64,13 @@ The business cards example from the [howto video](https://www.youtube.com/embed/
 How do you use ScribusGenerator in combination with other tools via the command-line?
 
 
+
+## How to use multiple records on a single page ? (%SG_NEXT-RECORD%)
+(this section used to be a <a id="Cards deck walkthrough">Cards deck walkthrough</a>)
+
+The feature to include several data records on a single page (or document) works great but is error prone, please read (and improve) our dedicated wiki page: https://github.com/berteh/ScribusGenerator/wiki/How-to-use-%25SG_NEXT-RECORD%25
+
+
 ## Tips and tricks
 ### Lists in CSV
 Create nice lists from CSV by using any UTF-8 character that would display as a nice bullet directly in your CSV. This character needs to be supported by the font in this particular scribus text paragraph. Some examples:
@@ -69,19 +84,7 @@ Just copy-past the utf-8 symbol from any characters table on the internet, like 
 
 To update dynamically the attribute of your choice (rotation, drop shadow shade, line type,... you name it), just create 1 scribus document with one variant, save it, make the single (attribute) change, saved under another name and do a "diff" comparison between the 2 files. The only difference between the 2 files is then exactly the attribute you need to update dynamically with Scribus Generator.
 
-### Cards deck walkthrough 
 
-A short step-by-step guide to create your cards deck, by @UltraSalem, as used for [his beautiful Kings of War Vanguard cards](https://gitlab.com/blkjck/kow_player_aids):
-
-1. Build your card and card back once.
-2. Ensure a text box appears on the card somewhere containing "%SG_NEXT-RECORD%".
-3. Raise the %SG_NEXT-RECORD% text box to be **the highest level** using the up arrow in the properties box.
-4. Select all and group all the card elements together.
-5. Item menu -> multiple duplicate. Make it repeat an additional 3 times to fill the page with 4 cards. 1.5mm vertical gap.
-6. Select each card group and ungroup them in turn.
-7. Remove the %SG_NEXT-RECORD% text box from the last card. The script knows to go to the next record at the end of the single page automatically.
- 
-For some reason it gets all wonky if the card elements are still grouped when running the script, output only starting half way down the first page, and every other page was blank.
 
 
 # WARNING for advanced users

@@ -40,18 +40,47 @@ A short step-by-step guide to create your cards deck, by @UltraSalem, as used fo
  
 For some reason it gets all wonky if the card elements are still grouped when running the script, output only starting half way down the first page, and every other page was blank.
 
-### FAQ
+## Other examples
 
-#### Does grouping make a difference?
+###  Monsters Game Cards
 
-No. I just group them because it makes the layout of repeating elements a breeze with the multiply and "align and distribute" features. Really nice things in there to either glue things with no spacing, or spacing them evenly, align, spread... you name it.
+A full example to generate Monsters Game Cards based on [Dungeon World](http://www.dungeon-world.com/) is available in the [MonsterCards](https://github.com/berteh/ScribusGenerator/tree/master/example/MonsterCards) directory, created by [Dustin Andrews](https://github.com/dustinandrews):
+
+[![Illustration: Example card deck of monsters, by Dustin Andrew](https://github.com/berteh/ScribusGenerator/raw/master/pic/MonsterCards_partial.png)](https://github.com/berteh/ScribusGenerator/raw/master/example/MonsterCards/MonsterCards_partial.pdf)
+
+
+## FAQ
+
+### Does _level_ make a difference, for advanced layout, groups and layers
+
+It seems the Scribus SLA format orders items based on their _Level_ in Scribus... and thus Scribus Generator too.
+
+For advanced layouts (groups, layers,...) we thus  recommend to put your main item on the first level, together with the ``%SG_NEXT-RECORD%`` token before you group them together, for it to behave properly (assuming you call next record at the beginning of your 2nd item and next ones).
+
+### Does _grouping_ make a difference?
+
+It appears not, as Scribus stores the group as XML element attribute and not as a hierarchy.
+
+I just group them because it makes the layout of repeating elements a breeze with the "multiply" and "align and distribute" features. Really nice things in there to either glue things with no spacing, or spacing them evenly, align, spread... you name it.
 
 But maybe it does in more recent Scribus versions as Grouping and then Ungrouping elements seems to changer their sequence in the SLA source file... but sometimes only.
 
-#### Why is it so tough ?
+### Why is it so tough ?
 
 The %SG_NEXT-RECORD% is processed as soon as it is met in the **sequential** order of the lines in the SLA template source code... because at the time of implementing it Scribus did not properly use the XML elements hierarchy for groups.
 
 Combined with the fact that elements are stored in the SLA more or less in their order of creation rather than graphical position it becomes really difficult.  I usually resort to moving the element containg the %SG_NEXT-RECORD% manually in the SLA code if fixing it seems difficult.
 
 We needed a mechanism that could fit any layout (left-right, right-left, top-bottom, multiple rows or columns, you name it), and would integrate with the Scribus user interface without changes. Any improvement idea is welcome, simply ([create a new issue](https://github.com/berteh/ScribusGenerator/issues/new/choose)).
+
+
+## History
+
+### Changes in NEXT-RECORD syntax
+
+Please note Scribus Generator v2.8 (from January 2019) changed the syntax of the ["Next Record" feature](https://github.com/berteh/ScribusGenerator#multiple-records-on-a-single-page)
+to a less confusing name, as per [suggestion #118](https://github.com/berteh/ScribusGenerator/issues/118)
+
+Update your older templates manually, changing ``%VAR_NEXT-RECORD%`` to ``%SG_NEXT-RECORD%``, or all at once by calling, for instance:
+    
+    python ./ConvertVAR_NEXT-RECORDToSG28.py ~/ScribusProjects/*/*.sla

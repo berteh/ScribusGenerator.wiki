@@ -76,19 +76,19 @@ The feature to include several data records on a single page (or document) works
 Create nice lists from CSV by using any UTF-8 character that would display as a nice bullet directly in your CSV. This character needs to be supported by the font in this particular scribus text paragraph. Some examples:
 
     Simple list," • Green
-• Red
-• Blue"
+    • Red
+    • Blue"
     Funny list," ● Green
-↝ Red
-∘ Blue
-😁 Purple
-☆ Yellow, and
-✔ Pink"
+    ↝ Red
+    ∘ Blue
+    😁 Purple
+    ☆ Yellow, and
+    ✔ Pink"
 
 Just copy-past the utf-8 symbol from any characters table on the internet, like https://unicode-table.com/en/#emoticons... and make sure you save your CSV as UTF-8.
 
 ### linefeed / carriage return (and tabulation) in CSV data
-As seen in the examples above, you can use the `return` (linefeed) character in your data. Just make sure this text is quoted.
+As seen in the examples above, you can use the `return` (linefeed) character in your data. Just make sure this _text is quoted_ is the CSV.
 
 Linefeed in googlesheets is `ctrl+return`.
 

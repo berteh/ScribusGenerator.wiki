@@ -3,7 +3,7 @@ Welcome to the ScribusGenerator wiki!
 Don't hesitate to contribute with your favorite examples in the gallery, templates and command-line tricks.
 
 ## International
-Introductions to Scribus Generator are available in other languages (feel free to improve this list!)
+Introductions to Scribus Generator are available in other languages (feel free to contribute to this list!)
 
 * in German: [Anleitung: Scribus-Layouts automatisch aus CSV-Datei füllen](https://www.tutonaut.de/anleitung-scribus-layouts-automatisch-aus-csv-datei-fuellen)
 * In Spanish: [Scribus Generator: Mail Merge con Scribus](https://javiersam.blogspot.com/2011/12/scribus-generator-mail-merge-con.html)
@@ -75,10 +75,25 @@ The feature to include several data records on a single page (or document) works
 ### Lists in CSV
 Create nice lists from CSV by using any UTF-8 character that would display as a nice bullet directly in your CSV. This character needs to be supported by the font in this particular scribus text paragraph. Some examples:
 
-    Simple list," • Green\n • Red\n • Blue"
-    Funny list," ● Green\n ↝ Red\n ∘ Blue\n, 😁 Purple\n ☆ Yellow\n ✔ Pink"
+    Simple list," • Green
+• Red
+• Blue"
+    Funny list," ● Green
+↝ Red
+∘ Blue
+😁 Purple
+☆ Yellow, and
+✔ Pink"
 
 Just copy-past the utf-8 symbol from any characters table on the internet, like https://unicode-table.com/en/#emoticons... and make sure you save your CSV as UTF-8.
+
+### linefeed / carriage return (and tabulation) in CSV data
+As seen in the examples above, you can use the `return` (linefeed) character in your data. Just make sure this text is quoted.
+
+Linefeed in googlesheets is `ctrl+return`.
+
+Same goes for a `tabulation` character.
+
 
 ### Advanced dynamic attributes
 

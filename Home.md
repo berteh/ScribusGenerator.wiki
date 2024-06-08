@@ -53,6 +53,11 @@ A Monsters Game Cards based on [Dungeon World](http://www.dungeon-world.com/) is
 
 [<img src="https://github.com/berteh/ScribusGenerator/raw/master/pic/MonsterCards_partial.png" alt="Example card deck of monsters, by Dustin Andrew" width="300px">](https://github.com/berteh/ScribusGenerator/raw/master/example/MonsterCards/MonsterCards_partial.pdf)
 
+### Other games cards
+[drentsoft](https://github.com/drentsoft) has created beautiful graphic custom cards using ScribusGenerator and (many) SVG graphics bits:
+
+![image](https://user-images.githubusercontent.com/1520613/201503868-60c75f28-bc03-4ff6-9293-77bbbd51e5f5.png)
+
 ### Business Cards
 The business cards example from the [howto video](https://www.youtube.com/embed/kMsRn38TOiQ), its [template](https://github.com/berteh/ScribusGenerator/blob/master/example/Business_Card.sla) and [data](https://github.com/berteh/ScribusGenerator/blob/master/example/Business_Card.csv).
 
